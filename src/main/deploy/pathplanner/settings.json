@@ -1,0 +1,40 @@
+{
+  "robotWidth": 0.9398,
+  "robotLength": 0.9398,
+  "holonomicMode": true,
+  "pathFolders": [
+    "Barge Starts",
+    "Left Score",
+    "Right Score",
+    "Test Paths",
+    "To Coral Station"
+  ],
+  "autoFolders": [],
+  "defaultMaxVel": 1.0,
+  "defaultMaxAccel": 1.0,
+  "defaultMaxAngVel": 540.0,
+  "defaultMaxAngAccel": 720.0,
+  "defaultNominalVoltage": 12.0,
+  "robotMass": 45.359,
+  "robotMOI": 6.883,
+  "robotTrackwidth": 0.546,
+  "driveWheelRadius": 0.048,
+  "driveGearing": 6.75,
+  "maxDriveSpeed": 5.45,
+  "driveMotorType": "sparkmax",
+  "driveCurrentLimit": 49.0,
+  "wheelCOF": 1.2,
+  "flModuleX": 0.273,
+  "flModuleY": 0.273,
+  "frModuleX": 0.273,
+  "frModuleY": -0.273,
+  "blModuleX": -0.273,
+  "blModuleY": 0.273,
+  "brModuleX": -0.273,
+  "brModuleY": -0.273,
+  "bumperOffsetX": 0.0,
+  "bumperOffsetY": 0.0,
+  "robotFeatures": [
+    "{\"name\":\"Scoring Side\",\"type\":\"rounded_rect\",\"data\":{\"center\":{\"x\":0.250825,\"y\":0.35},\"size\":{\"width\":0.3,\"length\":0.2},\"borderRadius\":0.05,\"strokeWidth\":0.02,\"filled\":false}}"
+  ]
+}
