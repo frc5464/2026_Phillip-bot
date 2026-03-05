@@ -3,7 +3,7 @@ package frc.robot.subsystems;
 import com.revrobotics.spark.SparkMax;
 import com.revrobotics.spark.SparkLowLevel.MotorType;
 
-public class exampleSubsystem {
+public class ExampleSubsystem {
     SparkMax testmotor = new SparkMax(9, MotorType.kBrushless);
 
 
